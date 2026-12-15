@@ -14,7 +14,7 @@ export function generarReporte(estado : estadoMatricula) {
         case "FINALIZADA":
             return `Matrícula finalizada con nota media de ${estado.notaMedia}`;
         
-        default {
+        default: {
 
             const estadoNoContemplado : never = estado;
             return estadoNoContemplado;
