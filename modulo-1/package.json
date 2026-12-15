@@ -1,0 +1,28 @@
+{
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alicia-pass/typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Alicia-pass/typescript/issues"
+  },
+  "homepage": "https://github.com/Alicia-pass/typescript#readme",
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
